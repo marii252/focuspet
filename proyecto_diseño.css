@@ -1,0 +1,112 @@
+
+/*font*/
+
+@font-face{
+    font-family: 'pixel';
+    src: url('fuente/DaydreamRegular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+/*background*/
+
+body {
+  background-image: url('catpink.png');
+  background-repeat: repeat;
+  animation: animation-bg 15s linear infinite;
+  background-size: 100px 100px; 
+}
+
+@keyframes animation-bg {
+  from { background-position: 0 0; }
+  to   { background-position: 500px 500px; }
+}
+
+/*header title*/
+
+h1 {
+  font-family: 'pixel';
+  color: #541d46;
+  font-size: small;
+  padding: 20px;
+  text-align: center;
+}
+
+/*adoption title*/
+
+.body_adoptiontitle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  font-family: 'pixel', monospace;
+}
+
+.container_button {
+ 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px; 
+  padding: 2px;
+
+}
+
+.adoption-title {
+  color: #541d46;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/*adoption button*/
+
+.btn-pixel {
+  position: relative;
+  font-family: 'pixel', monospace;
+  font-size: 2.2rem;
+  letter-spacing: 3px;
+  color: #7c2452; 
+  background-color: #ff2a6d; 
+  border: none;
+  padding: 22px 55px;
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+  box-shadow: 
+
+    inset 0 6px 0 0 #ff6b97,
+    inset 0 -8px 0 0 #d90b43,
+    
+    0 -6px 0 0 #541d46,
+    0 6px 0 0 #541d46,
+    -6px 0 0 0 #541d46,
+    6px 0 0 0 #541d46,
+
+    -12px 0 0 -6px #541d46,
+    12px 0 0 -6px #541d46,
+    0 -12px 0 -6px #541d46,
+    0 12px 0 -6px #541d46;
+}
+
+.btn-pixel:hover {
+  background-color: #ff427d;
+  transform: scale(1.02);
+}
+
+.btn-pixel:active {
+  transform: translateY(4px);
+  box-shadow: 
+    inset 0 4px 0 0 #d90b43,
+    0 -6px 0 0 #541d46,
+    0 6px 0 0 #541d46,
+    -6px 0 0 0 #541d46,
+    6px 0 0 0 #541d46,
+    -12px 0 0 -6px #541d46,
+    12px 0 0 -6px #541d46,
+    0 -12px 0 -6px #541d46,
+    0 12px 0 -6px #541d46;
+}
+
+

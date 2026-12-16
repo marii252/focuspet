@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusPet</title>
+    <link rel="stylesheet" href="proyecto_diseño.css">
+</head>
+<body>
+     <header>
+         <h1>FocusPet</h1>
+     </header>
+      
+     <!--intro screen-->
+    <main class="adoption" id="start_screen">
+    <p class="adoption_title">Presiona para adoptar a una mascota!</p>
+    <button class="btn_pixel" id="btn_start" type="button">START</button>
+    <audio id="audio_start" src="sounds/button.wav" preload="auto"></audio>
+   </main>
+
+     <!--pet select-->
+    <section class="pet_select hidden" id="pet_select">
+    <h2 class="select_title">SELECCIONA UNA MASCOTA</h2>
+
+    <div class="pets">
+        <!--pet1-->
+        <button class="pet_card bg_pet_1" type="button" data-pet="PENGUIN" data-audio="sounds/button_select.wav">
+        <img src="pets/pink_penguin.gif" alt="penguin" class="pet_sprite">
+        <span class="pet_name">PENGUIN</span>
+       <audio id="audio_hover" src="sounds/button_select.wav" preload="auto"></audio>
+       <audio id="audio_select" src="sounds/pet_select.wav" preload="auto"></audio>
+      </button>
+    </div>
+
+    <p class="select_msg" id="select_msg"></p>
+
+</section>
+  
+    <script src="proyecto_tecnico.js"></script>
+
+</body>
+
+</html>
